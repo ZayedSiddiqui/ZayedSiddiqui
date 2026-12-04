@@ -30,6 +30,12 @@ I am studying these languages:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
+## My GitHub stats
+
+![Zayed's GitHub stats](https://github-readme-stats.vercel.app/api?username=ZayedSiddiqui&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ZayedSiddiqui&layout=compact&theme=tokyonight&hide_border=true)
+
 ## Let's connect
 
 - 💼 LinkedIn: [linkedin.com/in/zayed-siddiqui](https://www.linkedin.com/in/zayed-siddiqui/)
