@@ -7,8 +7,8 @@ I'm a Computer Science Engineering student. I like building things that work and
 - 🌐 Web development
 - 🤖 AI and Machine Learning
 - 🦾 Robotics
-- 💻 Software development
-- 🚀 Entrepreneurship (a growing interest)
+- 💼 Business
+- 🎨 UI/UX design
 
 I have taken part in hackathons and built projects for college. I'm still learning, and I enjoy it.
 
