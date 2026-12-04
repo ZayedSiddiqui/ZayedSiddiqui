@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Zayed Siddiqui 👋
 
-<!--
-**ZayedSiddiqui/ZayedSiddiqui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science Engineering student. I like building things that work and learning by making projects.
 
-Here are some ideas to get you started:
+## What I'm into
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 Web development
+- 🤖 AI and Machine Learning
+- 🦾 Robotics
+- 💻 Software development
+- 🚀 Entrepreneurship (a growing interest)
+
+I have taken part in hackathons and built projects for college. I'm still learning, and I enjoy it.
+
+## Projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| [CineFind](https://github.com/ZayedSiddiqui/CineFind) | A movie search and discovery website. It uses the OMDb API to show movie information, and users can save favourite movies to a personal watchlist using Local Storage. | HTML, CSS, JavaScript, OMDb API |
+
+More projects will be added here as I finish them.
+
+## Languages I'm studying
+
+I am studying these languages:
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## Let's connect
+
+- 💼 LinkedIn: [linkedin.com/in/zayed-siddiqui](https://www.linkedin.com/in/zayed-siddiqui/)
+- 📧 Email: [zayedsiddiquio9@gmail.com](mailto:zayedsiddiquio9@gmail.com)
